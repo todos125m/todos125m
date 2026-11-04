@@ -57,10 +57,10 @@ I build AI systems for Persian-speaking users — multi-agent orchestration, ret
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="assets/flow.jpg" alt="Flow: a small core behind a host boundary, modules docking to it, and an assistant suggesting a module">
-      <p><b>Flow</b><br>
-      A modular Persian app: a tiny core, a module bazaar, and an assistant that suggests the right module at the right time. Privacy-first telemetry and 206 tests.<br>
-      <sub>React · Vite · Vitest · PHP</sub></p>
+      <a href="https://github.com/todos125m/heo-cu-planner"><img src="assets/heo-cu.jpg" alt="heo-cu-planner: Gaussian-process trend of overpotential against Cu loading with a suggested next experiment"></a>
+      <p><b><a href="https://github.com/todos125m/heo-cu-planner">heo-cu-planner</a></b> · <a href="https://todos125m.github.io/heo-cu-planner/">live</a><br>
+      Offline Persian/English tool for planning, analysing and simulating the Cu-loading series of a published OER study. Independent prototype.<br>
+      <sub>JavaScript · Gaussian process · SVG</sub></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/todos125m/persian-edu-platform"><img src="assets/persian-edu.jpg" alt="Persian Edu Platform: RTL landing page of the online academy"></a>

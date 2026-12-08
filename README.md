@@ -71,6 +71,11 @@ I build AI systems for Persian-speaking users — multi-agent orchestration, ret
   </tr>
 </table>
 
+### Research and experiments
+
+- **[selfcorrect-grpo](https://github.com/todos125m/selfcorrect-grpo)** (in progress): SFT + GRPO pipeline asking whether a progress reward helps a small code model revise its code, with pre-registered analysis plans. <sub>Python · PyTorch · TRL · Docker sandbox</sub>
+- **[pulse-sudoku](https://github.com/todos125m/pulse-sudoku)**: a geometric tie-breaker for cell selection in backtracking Sudoku solvers, compared in pairs on 400 puzzles. <sub>JavaScript</sub>
+
 ### Toolbox
 
 - **AI & data:** Python · FastAPI · Pydantic · SQLAlchemy · PyMuPDF · MediaPipe · OpenCV · NumPy · Claude, Gemini and Groq APIs · RAG · prompt engineering

@@ -74,6 +74,7 @@ I build AI systems for Persian-speaking users — multi-agent orchestration, ret
 
 ### Research and experiments
 
+- **[persian-ocr](https://github.com/todos125m/persian-ocr)**: OCR for printed Persian text with a 20 MB model that runs on CPU; 3.7% character error rate on the IDPL-PFOD test split. <sub>Python · PyTorch · OpenCV</sub>
 - **[selfcorrect-grpo](https://github.com/todos125m/selfcorrect-grpo)** (in progress): SFT + GRPO pipeline asking whether a progress reward helps a small code model revise its code, with pre-registered analysis plans. <sub>Python · PyTorch · TRL · Docker sandbox</sub>
 - **[pulse-sudoku](https://github.com/todos125m/pulse-sudoku)**: a geometric tie-breaker for cell selection in backtracking Sudoku solvers, compared in pairs on 400 puzzles. <sub>JavaScript</sub>
 

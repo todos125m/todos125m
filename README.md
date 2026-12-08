@@ -4,6 +4,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch">
   <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
   <img src="https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude API">
   <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini">
@@ -75,11 +76,5 @@ I build AI systems for Persian-speaking users — multi-agent orchestration, ret
 
 - **[selfcorrect-grpo](https://github.com/todos125m/selfcorrect-grpo)** (in progress): SFT + GRPO pipeline asking whether a progress reward helps a small code model revise its code, with pre-registered analysis plans. <sub>Python · PyTorch · TRL · Docker sandbox</sub>
 - **[pulse-sudoku](https://github.com/todos125m/pulse-sudoku)**: a geometric tie-breaker for cell selection in backtracking Sudoku solvers, compared in pairs on 400 puzzles. <sub>JavaScript</sub>
-
-### Toolbox
-
-- **AI & data:** Python · FastAPI · Pydantic · SQLAlchemy · PyMuPDF · MediaPipe · OpenCV · NumPy · Claude, Gemini and Groq APIs · RAG · prompt engineering
-- **Data stores:** PostgreSQL · MySQL · Supabase · Prisma
-- **Shipping products:** React · Next.js · NestJS · Flutter · Capacitor · PHP
 
 <sub>Most of my product work lives in private repositories.</sub>

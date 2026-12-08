@@ -36,6 +36,20 @@ I build AI systems for Persian-speaking users — multi-agent orchestration, ret
       <sub>Python · FastAPI · SQLAlchemy · Claude</sub></p>
     </td>
     <td width="50%" valign="top">
+      <a href="https://github.com/todos125m/persian-ocr"><img src="assets/persian-ocr.jpg" alt="persian-ocr"></a>
+      <p><b><a href="https://github.com/todos125m/persian-ocr">persian-ocr</a></b><br>
+      OCR for printed Persian text with a 20 MB model that runs on CPU; 3.7% character error rate on the IDPL-PFOD test split.<br>
+      <sub>Python · PyTorch · OpenCV</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/todos125m/selfcorrect-grpo"><img src="assets/selfcorrect-grpo.jpg" alt="selfcorrect-grpo"></a>
+      <p><b><a href="https://github.com/todos125m/selfcorrect-grpo">selfcorrect-grpo</a></b><br>
+      In progress: does a progress reward help a small code model revise its code? SFT + GRPO with pre-registered analysis plans.<br>
+      <sub>Python · PyTorch · TRL · Docker</sub></p>
+    </td>
+    <td width="50%" valign="top">
       <a href="https://github.com/younespuri/AirTouch"><img src="assets/airtouch.jpg" alt="AirTouch: hand landmarks tracked from a webcam drive the mouse and draw in the air"></a>
       <p><b><a href="https://github.com/younespuri/AirTouch">AirTouch</a></b> · with <a href="https://github.com/younespuri">@younespuri</a><br>
       Control your computer without touching it: move the mouse and write in the air with just your hand and a webcam.<br>
@@ -70,12 +84,15 @@ I build AI systems for Persian-speaking users — multi-agent orchestration, ret
       <sub>NestJS · Next.js 14 · Prisma · PostgreSQL</sub></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/todos125m/pulse-sudoku"><img src="assets/pulse-sudoku.jpg" alt="pulse-sudoku"></a>
+      <p><b><a href="https://github.com/todos125m/pulse-sudoku">pulse-sudoku</a></b><br>
+      A tie-breaker for cell selection in backtracking Sudoku solvers, compared in pairs on 400 puzzles.<br>
+      <sub>JavaScript</sub></p>
+    </td>
+    <td width="50%"></td>
+  </tr>
 </table>
-
-### Research and experiments
-
-- **[persian-ocr](https://github.com/todos125m/persian-ocr)**: OCR for printed Persian text with a 20 MB model that runs on CPU; 3.7% character error rate on the IDPL-PFOD test split. <sub>Python · PyTorch · OpenCV</sub>
-- **[selfcorrect-grpo](https://github.com/todos125m/selfcorrect-grpo)** (in progress): SFT + GRPO pipeline asking whether a progress reward helps a small code model revise its code, with pre-registered analysis plans. <sub>Python · PyTorch · TRL · Docker sandbox</sub>
-- **[pulse-sudoku](https://github.com/todos125m/pulse-sudoku)**: a geometric tie-breaker for cell selection in backtracking Sudoku solvers, compared in pairs on 400 puzzles. <sub>JavaScript</sub>
 
 <sub>Most of my product work lives in private repositories.</sub>

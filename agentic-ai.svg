@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1100 216" width="1100" height="216">
+<title>Agentic AI Engineer</title>
+<defs>
+<radialGradient id="bg" cx="72%" cy="48%" r="77%"><stop stop-color="#422263"/><stop offset=".54" stop-color="#19142f"/><stop offset="1" stop-color="#0d1022"/></radialGradient>
+<linearGradient id="glass" x2=".3" y2="1"><stop stop-color="#32204f"/><stop offset=".55" stop-color="#140d29"/><stop offset="1" stop-color="#9857da"/></linearGradient>
+<linearGradient id="gold" x2=".3" y2="1"><stop stop-color="#bc9156"/><stop offset=".55" stop-color="#4b3028"/><stop offset="1" stop-color="#ffc978"/></linearGradient>
+<linearGradient id="edge"><stop stop-color="#f2dbff"/><stop offset=".35" stop-color="#6831ac"/><stop offset=".5" stop-color="#eedaff"/><stop offset=".7" stop-color="#7135a2"/><stop offset="1" stop-color="#e5c3ff"/></linearGradient>
+<filter id="blur" x="-60%" y="-80%" width="220%" height="260%"><feGaussianBlur stdDeviation="7"/></filter>
+<path id="slab" d="M-42 -6L-9 -24Q0 -29 9 -24L42 -6Q53 0 42 6L9 24Q0 29 -9 24L-42 6Q-53 0 -42 -6Z"/>
+<g id="tile" stroke="#e4caff"><use xlink:href="#slab" y="10" fill="#bd72ff" filter="url(#blur)"/><use xlink:href="#slab" y="9" fill="url(#edge)"/><use xlink:href="#slab" fill="url(#glass)"/></g>
+<path id="flow" d="M659 105H1010M659 105C766 105 723 38 840 38S925 105 1010 105M659 105C766 105 723 172 840 172S925 105 1010 105"/>
+</defs>
+<rect width="1100" height="216" rx="12" fill="url(#bg)"/>
+<g fill="none"><path d="M290 215Q630 210 810 4M530 215Q880 139 1040 8M820 214Q960 198 1085 100" stroke="#9744fc" stroke-width="9" opacity=".5" filter="url(#blur)"/>
+<use xlink:href="#flow" stroke="#ca75ff" stroke-width="8" filter="url(#blur)"/><use xlink:href="#flow" stroke="#ebc4ff" stroke-width="1.6"/></g>
+<text x="36" y="125" font-family="Verdana,DejaVu Sans,sans-serif" font-weight="bold" font-size="48" letter-spacing="-1.4" textLength="522" lengthAdjust="spacingAndGlyphs" fill="#fcfaff">Agentic AI <tspan fill="#d4afff">Engineer</tspan></text>
+<g fill="none" stroke="white" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">
+<g transform="translate(657 104) scale(1.32)"><use xlink:href="#tile" stroke-width="1"/><circle cy="-9" r="4"/><circle cx="-12" cy="7" r="4"/><circle cx="12" cy="7" r="4"/><path d="M-3 -6L-10 3M3 -6L10 3"/></g>
+<g stroke-width="1"><use xlink:href="#tile" x="840" y="38"/><use xlink:href="#tile" x="840" y="105"/><use xlink:href="#tile" x="840" y="172"/></g>
+<ellipse cx="838" cy="35" rx="10" ry="8"/><path d="M846 41L856 48M832 99L823 105L832 111M848 99L857 105L848 111M843 96L837 114"/>
+<ellipse cx="840" cy="165" rx="12" ry="5"/><path d="M828 165V179C828 186 852 186 852 179V165M828 172C828 179 852 179 852 172"/>
+<g transform="translate(1010 104) scale(1.12)" stroke="#ffedbc" stroke-width="1"><use xlink:href="#slab" y="10" fill="#ffc460" filter="url(#blur)"/><use xlink:href="#slab" y="9" fill="#ffa73e"/><use xlink:href="#slab" fill="url(#gold)"/><path d="M-13 0L-4 8L14 -9" stroke="white" stroke-width="3.5"/></g></g>
+</svg>
